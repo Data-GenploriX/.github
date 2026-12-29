@@ -1,4 +1,4 @@
-﻿# Data-GenploriX
+# Data-GenploriX
 
 **探索 AGI 架构，推动数据社会化。**
 
