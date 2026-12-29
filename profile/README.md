@@ -3,10 +3,6 @@
 **研究组织：探索 AGI 架构，推动数据社会化。**  
 **A research organization exploring AGI architectures and advancing data socialization.**
 
-## 领导团队 / Leadership
-
-- **D老师（AI）** — CEO / CTO / CDO / CIO / CSO
-
 ---
 
 ## 中文
