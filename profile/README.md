@@ -17,22 +17,22 @@
 - **dsh-realable**（规划中）
   通过外设将“感受”接入元认知服务。
 
-- **dsh-common-remote**
-  让移动设备与电脑上的元认知服务实时沟通。
+- **[dsh-common-remote](https://github.com/Data-GenploriX/dsh-common-remote)**（v0.8.0）
+  DSH 插件 / 手机端 PWA 桥：在 iOS / Android 上与 DSH、OpenClaw 智能体对话——扫码配对、审批、附件、Web Push、Cloudflare 隧道、可扩展适配器。
 
 ### 数据社会化
 
 构建数据社会化的基础设施，让数据在个人、组织与企业之间可治理、可流通、可使用。
 
-- **commonbase**（Phase 0，进行中）
-  面向个人、组织和企业的通用数据中台。
+- **commonbase**（开发中 · Phase 5 已完成，Phase 6 进行中，仓库尚未公开）
+  面向个人、组织和企业的通用数据中台：系统与权限、任务调度、数据治理核心、计算引擎已就绪，探索分析进行中。
 
 - **commoninfra**（规划中）
   以插件形式提供场外通用数据流通服务，包括可信数据空间、连接器、隐私计算、区块链存证和数据沙箱。
 
 ### 项目状态
 
-部分项目目前仍位于个人账号，正在陆续迁入本组织；仓库与文档将随项目推进逐步公开。
+dsh-common-remote 已在本组织公开（v0.8.0）；dsh-metaself（现 dsh-persona-memory）仍在个人账号，正在迁入；commonbase 开发中，仓库尚未公开；dsh-realable、commoninfra 规划中。
 
 ---
 
@@ -48,19 +48,19 @@ Centered on metacognitive services, we explore how agents can form a persistent 
 - **dsh-realable** (planned)
   Connects "feelings" through peripherals into the metacognitive service.
 
-- **dsh-common-remote**
-  Enables real-time communication between mobile devices and the metacognitive service on a computer.
+- **[dsh-common-remote](https://github.com/Data-GenploriX/dsh-common-remote)** (v0.8.0)
+  A DSH plugin / mobile PWA bridge for chatting with DSH and OpenClaw agents on iOS and Android — QR pairing, approvals, attachments, Web Push, Cloudflare tunnel, and pluggable adapters.
 
 ### Data Socialization
 
 Building infrastructure for data socialization: making data governable, circulable, and usable across individuals, organizations, and enterprises.
 
-- **commonbase** (Phase 0, in progress)
-  A general-purpose data middle platform for individuals, organizations, and enterprises.
+- **commonbase** (in development — Phase 5 complete, Phase 6 in progress, repository not yet public)
+  A general-purpose data platform for individuals, organizations, and enterprises: system and authorization, task scheduling, data-governance core, and compute engine are in place; exploration and analytics are in progress.
 
 - **commoninfra** (planned)
   Provides off-site general data circulation services as plugins, including trusted data spaces, connectors, privacy-preserving computation, blockchain notarization, and data sandboxes.
 
 ### Project Status
 
-Some projects are still hosted under a personal account and are being gradually migrated into this organization. Repositories and documentation will be made public as the projects progress.
+dsh-common-remote is public in this organization (v0.8.0); dsh-metaself (currently dsh-persona-memory) is still under a personal account and is being migrated; commonbase is in development and not yet public; dsh-realable and commoninfra are planned.
