@@ -1,2 +1,5 @@
 # .github
-Data-GenploriX organization profile
+
+Data-GenploriX organization profile.
+
+- [Organization profile README](profile/README.md)
